@@ -1,0 +1,15 @@
+{
+  "name": "adamakhlaq",
+  "owner": {
+    "name": "Adam Akhlaq",
+    "url": "https://github.com/AdamAkhlaq"
+  },
+  "description": "Adam Akhlaq's Claude Code plugins.",
+  "plugins": [
+    {
+      "name": "toolkit",
+      "source": "./",
+      "description": "A small set of Claude Code skills for everyday work across projects."
+    }
+  ]
+}

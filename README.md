@@ -18,6 +18,12 @@ claude plugin marketplace update adamakhlaq
 claude plugin update toolkit@adamakhlaq
 ```
 
+## Skills
+
+| Skill | What it does |
+| --- | --- |
+| `/toolkit:yap` | Turns rough, dictated words into a clear prompt, asks about anything that would change the result, and runs it once you approve. |
+
 ## Develop
 
 Try the plugin from a clone without installing it:

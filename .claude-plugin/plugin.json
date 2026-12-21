@@ -1,0 +1,10 @@
+{
+  "name": "toolkit",
+  "description": "A small set of Claude Code skills for everyday work across projects.",
+  "author": {
+    "name": "Adam Akhlaq",
+    "url": "https://github.com/AdamAkhlaq"
+  },
+  "repository": "https://github.com/AdamAkhlaq/claude-code-toolkit",
+  "license": "MIT"
+}
